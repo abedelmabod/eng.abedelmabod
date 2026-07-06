@@ -1,0 +1,10 @@
+{
+  "name": "Abedelmabod Ahmed Portfolio",
+  "short_name": "Abedelmabod",
+  "description": "Full-Stack Developer and Cybersecurity Specialist",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#35f2a1",
+  "icons": [{"src":"img/abedelmabod-portrait.jpeg","sizes":"1200x1600","type":"image/jpeg","purpose":"any"}]
+}

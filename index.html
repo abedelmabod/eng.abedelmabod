@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abedelmabod Ahmed — Full-Stack Developer and Cybersecurity Specialist building fast, scalable and secure digital products.">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abedelmabod Ahmed | Full-Stack & Cybersecurity">
+  <meta property="og:description" content="End-to-end digital products: strategy, UI/UX, full-stack engineering, security and deployment.">
+  <meta property="og:image" content="img/abedelmabod-portrait.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>Abedelmabod Ahmed | Full-Stack & Cybersecurity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" id="page-loader" aria-hidden="true"><div class="loader-mark"><span>&lt;</span>Abedelmabod<span>/&gt;</span></div><div class="loader-line"><i></i></div></div>
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="cyber-grid" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Abedelmabod home"><span>&lt;</span>Abedelmabod<span>/&gt;</span></a>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#about" data-en="About" data-ar="عني">About</a>
+        <a href="projects.html" data-en="Projects" data-ar="المشاريع">Projects</a>
+        <a href="#services" data-en="Services" data-ar="خدماتي">Services</a>
+        <a href="certificates.html" data-en="Certificates" data-ar="الشهادات">Certificates</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light mode"><i class="fa-solid fa-sun"></i></button>
+        <button class="icon-btn" id="settings-toggle" aria-label="Open appearance settings"><i class="fa-solid fa-sliders"></i></button>
+        <button class="lang-btn" id="lang-toggle" aria-label="Switch language">AR</button>
+        <a href="#contact" class="nav-cta" data-en="Let's talk" data-ar="تواصل معي">Let's talk</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability"><span></span><span data-en="Available for selected projects" data-ar="متاح لمشاريع مختارة">Available for selected projects</span></div>
+          <p class="eyebrow">FULL-STACK DEVELOPER <span>×</span> SECURITY SPECIALIST</p>
+          <div class="type-line"><span data-en="I work as a" data-ar="أعمل كـ">I work as a</span> <strong id="typewriter"></strong><i></i></div>
+          <h1 data-en="I build digital products that are fast, scalable &amp; secure." data-ar="أبني منتجات رقمية سريعة، قابلة للتوسع وآمنة.">I build digital products that are <em>fast, scalable</em> &amp; secure.</h1>
+          <p class="hero-text" data-en="Founder of Pixel Shift. I turn ambitious ideas into production-grade web and mobile experiences — engineered with security from day one." data-ar="مؤسس Pixel Shift. أحوّل الأفكار الطموحة إلى تجارب ويب وموبايل جاهزة للإنتاج — مبنية بأمان منذ اليوم الأول.">Founder of Pixel Shift. I turn ambitious ideas into production-grade web and mobile experiences — engineered with security from day one.</p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary"><span data-en="Explore my work" data-ar="استكشف أعمالي">Explore my work</span><i class="fa-solid fa-arrow-right"></i></a>
+            <a href="assets/abedelmabod-cv.pdf" download class="btn btn-ghost"><i class="fa-solid fa-download"></i><span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span></a>
+          </div>
+          <div class="hero-proof">
+            <div><strong>4+</strong><span data-en="Years building" data-ar="سنوات خبرة">Years building</span></div>
+            <div><strong>10+</strong><span data-en="Credentials" data-ar="شهادات احترافية">Credentials</span></div>
+            <div><strong>3</strong><span data-en="Flagship products" data-ar="منتجات رئيسية">Flagship products</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait-ring">
+            <div class="code-card code-card-one"><i class="fa-solid fa-shield-halved"></i><span>Secure by design</span></div>
+            <img src="img/abedelmabod-portrait.jpeg" alt="Abedelmabod Ahmed" width="540" height="680">
+            <div class="code-card code-card-two"><span class="terminal-dot"></span><code>status: shipping</code></div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-strip" aria-label="Technologies"><div class="tech-track"><span>Next.js</span><i></i><span>React Native</span><i></i><span>Flutter</span><i></i><span>Firebase</span><i></i><span>AWS</span><i></i><span>OWASP</span><i></i><span>Next.js</span><i></i><span>React Native</span><i></i><span>Flutter</span><i></i><span>Firebase</span></div></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="section-heading reveal"><span class="section-number">01 / ABOUT</span><h2 data-en="Code, security and business — in one mindset." data-ar="البرمجة والأمن والأعمال — بعقلية واحدة.">Code, security and business — <em>in one mindset.</em></h2></div>
+        <div class="about-copy reveal">
+          <p data-en="I'm Abedelmabod, an Egyptian full-stack developer and cybersecurity specialist based in Port Said. I don't just make interfaces look good; I engineer complete systems that perform reliably and resist real-world threats." data-ar="أنا عبد المعبود، مطور Full-Stack ومتخصص أمن سيبراني من بورسعيد. لا أصمم واجهات جميلة فقط؛ بل أبني أنظمة متكاملة تعمل بكفاءة وتقاوم التهديدات الواقعية.">I'm Abedelmabod, an Egyptian full-stack developer and cybersecurity specialist based in Port Said. I don't just make interfaces look good; I engineer complete systems that perform reliably and resist real-world threats.</p>
+          <p data-en="As founder of Pixel Shift and a Business Administration student, I bridge technical execution with product strategy, risk assessment and team leadership." data-ar="بصفتي مؤسس Pixel Shift وطالب إدارة أعمال، أجمع بين التنفيذ التقني واستراتيجية المنتج وتقييم المخاطر وقيادة الفرق.">As founder of Pixel Shift and a Business Administration student, I bridge technical execution with product strategy, risk assessment and team leadership.</p>
+          <a href="#contact" class="text-link"><span data-en="Start a conversation" data-ar="ابدأ محادثة">Start a conversation</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section-heading split reveal"><div><span class="section-number">02 / SELECTED WORK</span><h2 data-en="Products built for real impact." data-ar="منتجات صُممت لتأثير حقيقي.">Products built for <em>real impact.</em></h2></div><p data-en="A selection of platforms engineered from requirements to deployment." data-ar="مجموعة من المنصات التي تم بناؤها من المتطلبات وحتى الإطلاق.">A selection of platforms engineered from requirements to deployment.</p></div>
+        <div class="project-filters reveal" role="group" aria-label="Project filters"><button class="active" data-filter="all" data-en="All projects" data-ar="كل المشاريع">All projects</button><button data-filter="web" data-en="Web platforms" data-ar="منصات ويب">Web platforms</button><button data-filter="mobile" data-en="Mobile" data-ar="موبايل">Mobile</button><button data-filter="data" data-en="Data systems" data-ar="أنظمة بيانات">Data systems</button></div>
+        <div class="projects">
+          <article class="project project-featured reveal" data-category="web" data-project="student" tabindex="0">
+            <div class="project-visual video-showcase"><video controls muted playsinline preload="none" poster="assets/projects/elhadidy.jpg"><source src="assets/projects/elhadidy.mp4" type="video/mp4"></video><span class="real-project"><i class="fa-solid fa-circle-play"></i> REAL PROJECT DEMO</span></div>
+            <div class="project-info"><span class="project-index">01 — EDUCATION</span><h3 data-en="Secure Student Management Platform" data-ar="منصة آمنة لإدارة الطلاب">Secure Student Management Platform</h3><p data-en="A centralized platform for Dr. Mohamed El-Hadidy to manage students, learning data and operations through a secure, streamlined experience." data-ar="منصة مركزية للدكتور محمد الحديدي لإدارة الطلاب والبيانات التعليمية والعمليات من خلال تجربة آمنة وسلسة.">A centralized platform for Dr. Mohamed El-Hadidy to manage students, learning data and operations through a secure, streamlined experience.</p><div class="tags"><span>Next.js</span><span>Firebase</span><span>Secure Auth</span></div><button class="details-btn" data-open-project="student"><span data-en="View case study" data-ar="عرض تفاصيل المشروع">View case study</span><i class="fa-solid fa-arrow-right"></i></button><span class="case-label"><i class="fa-solid fa-lock"></i><span data-en="Private client project" data-ar="مشروع خاص لعميل">Private client project</span></span></div>
+          </article>
+          <article class="project reveal" data-category="mobile" data-project="nook" tabindex="0">
+            <div class="project-visual video-showcase"><video controls muted playsinline preload="none" poster="assets/projects/nook.jpg"><source src="assets/projects/nook.mp4" type="video/mp4"></video><span class="real-project"><i class="fa-solid fa-circle-play"></i> REAL PROJECT DEMO</span></div>
+            <div class="project-info"><span class="project-index">02 — BARBER BUSINESS</span><h3 data-en="Nook Barber Sales & Management System" data-ar="نظام مبيعات وإدارة Nook Barber">Nook Barber Sales & Management System</h3><p data-en="A complete point-of-sale and business management system for Nook Barber, built to organize sales, services, customers and daily operations." data-ar="نظام متكامل لنقاط البيع وإدارة أعمال Nook Barber، لتنظيم المبيعات والخدمات والعملاء والعمليات اليومية.">A complete point-of-sale and business management system for Nook Barber, built to organize sales, services, customers and daily operations.</p><div class="tags"><span>POS</span><span>Realtime DB</span><span>Business Management</span></div><button class="details-btn" data-open-project="nook"><span data-en="View case study" data-ar="عرض تفاصيل المشروع">View case study</span><i class="fa-solid fa-arrow-right"></i></button></div>
+          </article>
+          <article class="project reveal" data-category="data" data-project="noxara" tabindex="0">
+            <div class="project-visual video-showcase"><video controls muted playsinline preload="none" poster="assets/projects/noxara.jpg"><source src="assets/projects/noxara.mp4" type="video/mp4"></video><span class="real-project"><i class="fa-solid fa-circle-play"></i> REAL PROJECT DEMO</span></div>
+            <div class="project-info"><span class="project-index">03 — EVENTS</span><h3 data-en="Noxara Event Data Tracking" data-ar="نظام تتبع بيانات فعالية Noxara">Noxara Event Data Tracking</h3><p data-en="A reliable database tracking system designed to keep event information organized, accessible and ready for live operations." data-ar="نظام موثوق لتتبع قواعد البيانات، يحافظ على معلومات الفعالية منظمة ومتاحة أثناء التشغيل المباشر.">A reliable database tracking system designed to keep event information organized, accessible and ready for live operations.</p><div class="tags"><span>Database</span><span>Analytics</span><span>Cloud</span></div><button class="details-btn" data-open-project="noxara"><span data-en="View case study" data-ar="عرض تفاصيل المشروع">View case study</span><i class="fa-solid fa-arrow-right"></i></button></div>
+          </article>
+          <article class="project reveal" data-category="web" tabindex="0">
+            <div class="project-visual video-showcase"><video controls muted playsinline preload="none" poster="assets/projects/pixelshift.jpg"><source src="assets/projects/pixelshift.mp4" type="video/mp4"></video><span class="real-project"><i class="fa-solid fa-circle-play"></i> REAL PROJECT DEMO</span></div>
+            <div class="project-info"><span class="project-index">04 — AGENCY</span><h3 data-en="Pixel Shift Agency Platform" data-ar="منصة وكالة Pixel Shift">Pixel Shift Agency Platform</h3><p data-en="A modern bilingual digital agency experience presenting services, process, work and client value with a conversion-focused design." data-ar="تجربة حديثة ثنائية اللغة لوكالة رقمية تعرض الخدمات وطريقة العمل والمشاريع بتصميم يركز على جذب العملاء.">A modern bilingual digital agency experience presenting services, process, work and client value with a conversion-focused design.</p><div class="tags"><span>Web Design</span><span>Bilingual</span><span>Business</span></div></div>
+          </article>
+          <article class="project reveal" data-category="web" tabindex="0">
+            <div class="project-visual video-showcase"><video controls muted playsinline preload="none" poster="assets/projects/games.jpg"><source src="assets/projects/games.mp4" type="video/mp4"></video><span class="real-project"><i class="fa-solid fa-circle-play"></i> REAL PROJECT DEMO</span></div>
+            <div class="project-info"><span class="project-index">05 — ENTERTAINMENT</span><h3 data-en="Pixel Shift Games" data-ar="منصة Pixel Shift للألعاب">Pixel Shift Games</h3><p data-en="A colorful interactive games storefront with playful visual language, product discovery and a clear purchase journey." data-ar="متجر ألعاب تفاعلي وملون بهوية مرحة، واستكشاف للمنتجات ومسار شراء واضح.">A colorful interactive games storefront with playful visual language, product discovery and a clear purchase journey.</p><div class="tags"><span>Interactive UI</span><span>Games</span><span>E-commerce</span></div></div>
+          </article>
+          <article class="project reveal" data-category="web" tabindex="0">
+            <div class="project-visual video-showcase"><video controls muted playsinline preload="none" poster="assets/projects/baya3.jpg"><source src="assets/projects/baya3.mp4" type="video/mp4"></video><span class="real-project"><i class="fa-solid fa-circle-play"></i> REAL PROJECT DEMO</span></div>
+            <div class="project-info"><span class="project-index">06 — EVENTS</span><h3 data-en="Baya3 Mazika Event Website" data-ar="موقع Baya3 Mazika للفعاليات">Baya3 Mazika Event Website</h3><p data-en="A premium event-production website showcasing the team, services and atmosphere through a bold, cinematic experience." data-ar="موقع احترافي لإنتاج الفعاليات يعرض الفريق والخدمات والأجواء من خلال تجربة جريئة وسينمائية.">A premium event-production website showcasing the team, services and atmosphere through a bold, cinematic experience.</p><div class="tags"><span>Events</span><span>Responsive</span><span>Branding</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container"><div class="section-heading reveal"><span class="section-number">03 / CAPABILITIES</span><h2 data-en="From first idea to secure launch." data-ar="من الفكرة الأولى إلى إطلاق آمن.">From first idea to <em>secure launch.</em></h2></div>
+        <div class="service-grid">
+          <div class="capability-group"><span>01</span><div><h3 data-en="Digital Products & Security" data-ar="المنتجات الرقمية والأمن">Digital Products & Security</h3><p data-en="Software experiences built and secured from concept to production." data-ar="تجارب برمجية يتم بناؤها وتأمينها من الفكرة إلى الإنتاج.">Software experiences built and secured from concept to production.</p></div><i class="fa-solid fa-code"></i></div>
+          <article class="service-card reveal"><span>01</span><i class="fa-solid fa-code"></i><h3 data-en="Web Development" data-ar="تطوير الويب">Web Development</h3><p data-en="Fast, responsive web applications with clean architecture and polished interactions." data-ar="تطبيقات ويب سريعة ومتجاوبة ببنية نظيفة وتفاعلات احترافية.">Fast, responsive web applications with clean architecture and polished interactions.</p><div>Next.js · APIs · Firebase</div></article>
+          <article class="service-card reveal"><span>02</span><i class="fa-solid fa-mobile-screen-button"></i><h3 data-en="Mobile Applications" data-ar="تطبيقات الموبايل">Mobile Applications</h3><p data-en="Cross-platform experiences that feel native, remain scalable and ship efficiently." data-ar="تجارب متعددة المنصات تبدو أصلية وقابلة للتوسع وسريعة الإطلاق.">Cross-platform experiences that feel native, remain scalable and ship efficiently.</p><div>Flutter · React Native · Expo</div></article>
+          <article class="service-card reveal"><span>03</span><i class="fa-solid fa-user-shield"></i><h3 data-en="Penetration Testing" data-ar="اختبار الاختراق">Penetration Testing</h3><p data-en="Practical security assessments that uncover vulnerabilities before attackers do." data-ar="تقييمات أمنية عملية تكشف الثغرات قبل أن يصل إليها المهاجمون.">Practical security assessments that uncover vulnerabilities before attackers do.</p><div>OWASP · VAPT · Reporting</div></article>
+          <article class="service-card reveal"><span>04</span><i class="fa-solid fa-shield-virus"></i><h3 data-en="Secure Code Review" data-ar="مراجعة الكود الآمن">Secure Code Review</h3><p data-en="Source-code audits and Secure SDLC practices built directly into delivery." data-ar="تدقيق الكود وممارسات دورة التطوير الآمنة مدمجة في عملية التسليم.">Source-code audits and Secure SDLC practices built directly into delivery.</p><div>Code Audit · Cloud · SDLC</div></article>
+          <div class="capability-group infrastructure"><span>02</span><div><h3 data-en="IT Infrastructure & Low Current" data-ar="البنية التحتية وأنظمة التيار الخفيف">IT Infrastructure & Low Current</h3><p data-en="On-site technology infrastructure designed, installed and tested for dependable operation." data-ar="بنية تقنية ميدانية يتم تصميمها وتركيبها واختبارها لتشغيل موثوق.">On-site technology infrastructure designed, installed and tested for dependable operation.</p></div><i class="fa-solid fa-server"></i></div>
+          <article class="service-card reveal"><span>01</span><i class="fa-solid fa-server"></i><h3 data-en="Servers & Device Systems" data-ar="السيرفرات وأنظمة الأجهزة">Servers & Device Systems</h3><p data-en="Building and configuring servers, workstations and complete device environments, followed by testing, maintenance and technical support." data-ar="بناء وإعداد السيرفرات ومحطات العمل وبيئات الأجهزة المتكاملة، ثم الاختبار والصيانة والدعم الفني.">Building and configuring servers, workstations and complete device environments, followed by testing, maintenance and technical support.</p><div>Servers · Workstations · Hardware · Configuration · Maintenance</div></article>
+          <article class="service-card reveal"><span>02</span><i class="fa-solid fa-network-wired"></i><h3 data-en="Networks & Low Current Systems" data-ar="الشبكات وأنظمة التيار الخفيف">Networks & Low Current Systems</h3><p data-en="Site assessment, network design, structured cabling and low-current implementation with documented testing and professional handover." data-ar="معاينة الموقع وتصميم الشبكات والكابلات المنظمة وتنفيذ التيار الخفيف مع اختبارات موثقة وتسليم احترافي.">Site assessment, network design, structured cabling and low-current implementation with documented testing and professional handover.</p><div>LAN · Structured Cabling · CCTV · Access Control · Low Current</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section toolkit">
+      <div class="container toolkit-grid"><div class="section-heading reveal"><span class="section-number">04 / TOOLKIT</span><h2 data-en="The right tool for every layer." data-ar="الأداة المناسبة لكل طبقة.">The right tool for <em>every layer.</em></h2></div>
+        <div class="skill-groups reveal">
+          <div class="skill-divider"><span>SOFTWARE & SECURITY</span><p data-en="Digital engineering stack" data-ar="منظومة الهندسة الرقمية">Digital engineering stack</p></div>
+          <div><span>FRONTEND</span><p>HTML5 · CSS3 · JavaScript · React · Next.js</p></div>
+          <div><span>MOBILE & BACKEND</span><p>Flutter · React Native · Expo · Firebase · APIs</p></div>
+          <div><span>SECURITY</span><p>Penetration Testing · OWASP Top 10 · DFIR · Ethical Hacking</p></div>
+          <div class="skill-divider"><span>PHYSICAL INFRASTRUCTURE</span><p data-en="On-site technology stack" data-ar="منظومة التقنية الميدانية">On-site technology stack</p></div>
+          <div><span>IT INFRASTRUCTURE</span><p>Server Building · Hardware Setup · System Configuration · Testing · Maintenance</p></div>
+          <div><span>NETWORKS & LOW CURRENT</span><p>Network Design · Structured Cabling · CCTV · Access Control · Low Current Systems</p></div>
+          <div><span>CLOUD & DELIVERY</span><p>AWS · Secure SDLC · Source Review · Project Management</p></div>
+        </div></div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container"><div class="section-heading split reveal"><div><span class="section-number">05 / JOURNEY</span><h2 data-en="Experience &amp; credentials." data-ar="الخبرة والشهادات.">Experience &amp; <em>credentials.</em></h2></div></div>
+        <div class="journey-grid">
+          <div class="timeline reveal">
+            <article><span>2025 — PRESENT</span><h3 data-en="Founder & Senior Full-Stack Developer" data-ar="مؤسس ومطور Full-Stack أول">Founder & Senior Full-Stack Developer</h3><h4>Pixel Shift · Digital Solutions Agency</h4><p data-en="Leading a cross-functional team and delivering secure, production-grade web and mobile products." data-ar="قيادة فريق متعدد التخصصات وتسليم منتجات ويب وموبايل آمنة وجاهزة للإنتاج.">Leading a cross-functional team and delivering secure, production-grade web and mobile products.</p></article>
+            <article><span>2021 — PRESENT</span><h3 data-en="Freelance Full-Stack Developer & Penetration Tester" data-ar="مطور Full-Stack ومختبر اختراق مستقل">Freelance Full-Stack Developer & Penetration Tester</h3><h4>Freelance · Port Said</h4><p data-en="Owning projects end-to-end, from requirements and development to security audits and deployment." data-ar="إدارة المشاريع بالكامل من المتطلبات والتطوير وحتى التدقيق الأمني والإطلاق.">Owning projects end-to-end, from requirements and development to security audits and deployment.</p></article>
+          </div>
+          <div class="credentials reveal"><h3 data-en="Selected credentials" data-ar="أبرز الشهادات">Selected credentials</h3>
+            <div class="credential"><span>ISC2</span><div><b>Certified in Cybersecurity (CC)</b><small>2025</small></div></div>
+            <div class="credential"><span>ITI</span><div><b>DFIR Bootcamp · CyberTalents</b><small>2024</small></div></div>
+            <div class="credential"><span>AWS</span><div><b>Cloud Training Credentials</b><small>2024</small></div></div>
+            <div class="credential"><span>CISCO</span><div><b>Ethical Hacker</b><small>2025</small></div></div>
+            <div class="credential"><span>UDACITY</span><div><b>Professional Front-End Development</b><small>2022</small></div></div>
+            <div class="extra-credentials" id="extra-credentials">
+              <div class="credential"><span>ITI</span><div><b>Web Application Pen Tester</b><small>2025 · ALPXcgLb1N</small></div></div>
+              <div class="credential"><span>ITI</span><div><b>Wireless Network Pen Tester</b><small>2025 · z7MrCulV12</small></div></div>
+              <div class="credential"><span>EDRAAK</span><div><b>Cyber Security Specialization</b><small>2023</small></div></div>
+              <div class="credential"><span>ITI</span><div><b>Python Programming Basics</b><small>2024 · 5t0wAFBA59</small></div></div>
+            </div>
+            <button class="show-more" id="show-credentials"><span data-en="Show all credentials" data-ar="عرض كل الشهادات">Show all credentials</span><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certificates-section" id="certificates">
+      <div class="container">
+        <div class="section-heading split reveal"><div><span class="section-number">06 / CREDENTIALS</span><h2 data-en="Verified learning. Practical depth." data-ar="تعلّم موثّق. وعمق عملي.">Verified learning. <em>Practical depth.</em></h2></div><p data-en="Selected certifications across cybersecurity, cloud, networking and development." data-ar="مجموعة مختارة من شهاداتي في الأمن السيبراني والسحابة والشبكات والتطوير.">Selected certifications across cybersecurity, cloud, networking and development.</p></div>
+        <div class="cert-filters reveal"><button class="active" data-cert-filter="all" data-en="All" data-ar="الكل">All</button><button data-cert-filter="security" data-en="Cybersecurity" data-ar="الأمن السيبراني">Cybersecurity</button><button data-cert-filter="network" data-en="Networks & Cloud" data-ar="الشبكات والسحابة">Networks & Cloud</button><button data-cert-filter="development" data-en="Development" data-ar="التطوير">Development</button></div>
+        <div class="cert-grid">
+          <a class="cert-card reveal" data-cert-category="security" href="assets/certificates/cisco-ethical-hacker.pdf" target="_blank"><div class="cert-image formal"><i class="fa-solid fa-shield-halved"></i><span>CISCO</span></div><div><small>2023 · CISCO</small><h3>Ethical Hacker</h3><p data-en="View official certificate" data-ar="عرض الشهادة الرسمية">View official certificate</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal" data-cert-category="security" href="assets/certificates/iti-dfir.jpg" target="_blank"><div class="cert-image"><img src="assets/certificates/iti-dfir.jpg" alt="ITI DFIR Bootcamp certificate" loading="lazy"></div><div><small>2024 · ITI × CYBERTALENTS</small><h3>Digital Forensics & Incident Response</h3><p data-en="Certificate no. 00000002076" data-ar="رقم الشهادة 00000002076">Certificate no. 00000002076</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal" data-cert-category="security" href="assets/certificates/owasp-top10.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/owasp-top10.png" alt="OWASP Top 10 badge" loading="lazy"></div><div><small>2024 · ITI MAHARA-TECH</small><h3>OWASP Top 10 (Web) 2021</h3><p data-en="Specialized role completion" data-ar="إتمام المسار التخصصي">Specialized role completion</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal" data-cert-category="security" href="assets/certificates/wireless-pentest.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/wireless-pentest.png" alt="Wireless penetration testing badge" loading="lazy"></div><div><small>2025 · ITI MAHARA-TECH</small><h3>Wireless Networks Penetration Testing</h3><p data-en="Professional learning path" data-ar="مسار تعلم احترافي">Professional learning path</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal" data-cert-category="network" href="assets/certificates/cloud-virtualization.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/cloud-virtualization.png" alt="Cloud and virtualization badge" loading="lazy"></div><div><small>2024 · ITI × VMWARE</small><h3>Cloud & Virtualization Concepts</h3><p data-en="Course completion badge" data-ar="شارة إتمام الدورة">Course completion badge</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal" data-cert-category="network" href="assets/certificates/redhat-admin.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/redhat-admin.png" alt="Red Hat administration badge" loading="lazy"></div><div><small>2024 · ITI MAHARA-TECH</small><h3>Red Hat System Administration I</h3><p data-en="Course completion badge" data-ar="شارة إتمام الدورة">Course completion badge</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal" data-cert-category="network" href="assets/certificates/network-security.pdf" target="_blank"><div class="cert-image badge"><img src="assets/certificates/network-security.png" alt="Network security badge" loading="lazy"></div><div><small>2024 · ITI MAHARA-TECH</small><h3>Introduction to Network Security</h3><p data-en="Verified certificate · 4FrTdFddWP" data-ar="شهادة موثقة · 4FrTdFddWP">Verified certificate · 4FrTdFddWP</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal" data-cert-category="development" href="assets/certificates/sololearn-html.pdf" target="_blank"><div class="cert-image"><img src="assets/certificates/html-sololearn.jpg" alt="Sololearn HTML certificate" loading="lazy"></div><div><small>2022 · SOLOLEARN</small><h3>HTML</h3><p>CT-GVQJSTAD</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal cert-extra" data-cert-category="development" href="assets/certificates/python-basics.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/python-basics.png" alt="Python programming badge" loading="lazy"></div><div><small>2024 · ITI MAHARA-TECH</small><h3>Python Programming Basics</h3><p data-en="Course completion badge" data-ar="شارة إتمام الدورة">Course completion badge</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal cert-extra" data-cert-category="network" href="assets/certificates/network-fundamentals.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/network-fundamentals.png" alt="Network fundamentals badge" loading="lazy"></div><div><small>2024 · ITI MAHARA-TECH</small><h3>Computer Network Fundamentals</h3><p data-en="Course completion badge" data-ar="شارة إتمام الدورة">Course completion badge</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal cert-extra" data-cert-category="network" href="assets/certificates/network-virtualization.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/network-virtualization.png" alt="Network virtualization badge" loading="lazy"></div><div><small>2024 · ITI × VMWARE</small><h3>Network Virtualization Concepts</h3><p data-en="Course completion badge" data-ar="شارة إتمام الدورة">Course completion badge</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="cert-card reveal cert-extra" data-cert-category="security" href="assets/certificates/cybersecurity-foundation.png" target="_blank"><div class="cert-image badge"><img src="assets/certificates/cybersecurity-foundation.png" alt="Cybersecurity foundation badge" loading="lazy"></div><div><small>2024 · ITI MAHARA-TECH</small><h3>Cybersecurity Foundation</h3><p data-en="Level completion badge" data-ar="شارة إتمام المستوى">Level completion badge</p></div><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <button class="cert-show-all reveal" id="cert-show-all"><span data-en="View all certificates" data-ar="عرض كل الشهادات">View all certificates</span><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </section>
+
+    <section class="section security-engineering" id="security-engineering"><div class="container"><div class="section-heading split reveal"><div><span class="section-number">07 / SECURITY ENGINEERING</span><h2 data-en="Security is part of the build, not an afterthought." data-ar="الأمان جزء من البناء، وليس خطوة لاحقة.">Security is part of the build, <em>not an afterthought.</em></h2></div><p data-en="Every product is designed, engineered and reviewed with real-world risk in mind." data-ar="كل منتج يتم تصميمه وبرمجته ومراجعته مع مراعاة مخاطر العالم الحقيقي.">Every product is designed, engineered and reviewed with real-world risk in mind.</p></div><div class="security-grid"><article class="reveal"><i class="fa-solid fa-code-branch"></i><span>01</span><h3>Secure SDLC</h3><p data-en="Threat-aware decisions from requirements and architecture through testing and release." data-ar="قرارات تراعي التهديدات من المتطلبات والبنية وحتى الاختبار والإطلاق.">Threat-aware decisions from requirements and architecture through testing and release.</p></article><article class="reveal"><i class="fa-solid fa-bug-slash"></i><span>02</span><h3>OWASP & Code Review</h3><p data-en="Defensive validation and source review against common application vulnerabilities." data-ar="التحقق الدفاعي ومراجعة الكود ضد أشهر ثغرات التطبيقات.">Defensive validation and source review against common application vulnerabilities.</p></article><article class="reveal"><i class="fa-solid fa-user-lock"></i><span>03</span><h3>Access & Data</h3><p data-en="Clear permissions, secure authentication and structured rules around sensitive data." data-ar="صلاحيات واضحة ومصادقة آمنة وقواعد منظمة حول البيانات الحساسة.">Clear permissions, secure authentication and structured rules around sensitive data.</p></article><article class="reveal"><i class="fa-solid fa-cloud-arrow-up"></i><span>04</span><h3>Secure Deployment</h3><p data-en="Production checks, hardened configuration and monitoring-ready delivery." data-ar="فحوصات إنتاج وإعدادات محمية وتسليم جاهز للمراقبة.">Production checks, hardened configuration and monitoring-ready delivery.</p></article></div></div></section>
+    <section class="section process-section"><div class="container"><div class="section-heading reveal"><span class="section-number">08 / PROCESS</span><h2 data-en="One owner. Every stage." data-ar="مسؤول واحد. في كل مرحلة.">One owner. <em>Every stage.</em></h2></div><div class="process-track"><div><b>01</b><i class="fa-regular fa-comments"></i><h3 data-en="Discover" data-ar="اكتشاف">Discover</h3><p data-en="Business goals and requirements" data-ar="أهداف العمل والمتطلبات">Business goals and requirements</p></div><div><b>02</b><i class="fa-solid fa-pen-ruler"></i><h3 data-en="Design" data-ar="تصميم">Design</h3><p>UX, UI & product flow</p></div><div><b>03</b><i class="fa-solid fa-code"></i><h3 data-en="Build" data-ar="برمجة">Build</h3><p data-en="Frontend, backend and data" data-ar="الواجهة والخلفية والبيانات">Frontend, backend and data</p></div><div><b>04</b><i class="fa-solid fa-shield-halved"></i><h3 data-en="Secure" data-ar="تأمين">Secure</h3><p data-en="Testing and code review" data-ar="الاختبار ومراجعة الكود">Testing and code review</p></div><div><b>05</b><i class="fa-solid fa-rocket"></i><h3 data-en="Launch" data-ar="إطلاق">Launch</h3><p data-en="Deploy, verify and hand over" data-ar="النشر والتحقق والتسليم">Deploy, verify and hand over</p></div></div></div></section>
+    <section class="section packages-section"><div class="container"><div class="section-heading split reveal"><div><span class="section-number">09 / ENGAGEMENTS</span><h2 data-en="Choose the right starting point." data-ar="اختر نقطة البداية المناسبة.">Choose the right <em>starting point.</em></h2></div><p data-en="Final scope and pricing follow a focused requirements review." data-ar="يتم تحديد النطاق والسعر النهائي بعد مراجعة مركزة للمتطلبات.">Final scope and pricing follow a focused requirements review.</p></div><div class="package-grid"><article><span>FOUNDATION</span><h3 data-en="Professional Website" data-ar="موقع احترافي">Professional Website</h3><ul><li>Custom UI/UX</li><li>Responsive development</li><li>SEO foundation</li><li>Secure deployment</li></ul><a href="#contact" data-en="Request scope →" data-ar="اطلب النطاق ←">Request scope →</a></article><article class="featured"><span>PRODUCT</span><h3 data-en="Web / Mobile System" data-ar="نظام ويب أو موبايل">Web / Mobile System</h3><ul><li>Product strategy</li><li>Full-stack engineering</li><li>Database & authentication</li><li>Testing & deployment</li></ul><a href="#contact" data-en="Discuss your product →" data-ar="ناقش منتجك ←">Discuss your product →</a></article><article><span>SECURITY</span><h3 data-en="Security Assessment" data-ar="تقييم أمني">Security Assessment</h3><ul><li>Application review</li><li>OWASP assessment</li><li>Risk-prioritized report</li><li>Remediation guidance</li></ul><a href="#contact" data-en="Request assessment →" data-ar="اطلب تقييماً ←">Request assessment →</a></article><article><span>INFRASTRUCTURE</span><h3 data-en="Servers, Networks & Low Current" data-ar="سيرفرات وشبكات وتيار خفيف">Servers, Networks & Low Current</h3><ul><li>Server & device setup</li><li>Network design and cabling</li><li>CCTV & access control</li><li>Testing and handover</li></ul><a href="#contact" data-en="Request site assessment →" data-ar="اطلب معاينة الموقع ←">Request site assessment →</a></article></div></div></section>
+    <section class="contact section" id="contact">
+      <div class="contact-glow"></div><div class="container contact-inner reveal">
+        <span class="section-number">07 / CONTACT</span>
+        <h2 data-en="Have an idea that deserves to be built right?" data-ar="لديك فكرة تستحق أن تُبنى بالشكل الصحيح؟">Have an idea that deserves<br>to be <em>built right?</em></h2>
+        <p data-en="Let's create something fast, scalable and secure." data-ar="دعنا نبني شيئاً سريعاً، قابلاً للتوسع وآمناً.">Let's create something fast, scalable and secure.</p>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row"><label><span data-en="Your name" data-ar="الاسم">Your name</span><input name="name" type="text" required autocomplete="name" placeholder="Ahmed"></label><label><span data-en="Your email" data-ar="البريد الإلكتروني">Your email</span><input name="email" type="email" required autocomplete="email" placeholder="hello@example.com"></label></div><div class="form-row"><label><span data-en="Project type" data-ar="نوع المشروع">Project type</span><select name="type" required><option value="">Choose...</option><option>Professional Website</option><option>Web / Mobile System</option><option>POS / Management System</option><option>Security Assessment</option><option>Servers & IT Infrastructure</option><option>Networks & Structured Cabling</option><option>Low Current Systems</option></select></label><label><span data-en="Expected budget" data-ar="الميزانية المتوقعة">Expected budget</span><select name="budget" required><option value="">Choose...</option><option>Under $500</option><option>$500 - $1,500</option><option>$1,500 - $5,000</option><option>$5,000+</option></select></label></div><label><span data-en="Preferred timeline" data-ar="المدة المفضلة">Preferred timeline</span><select name="timeline"><option>As soon as possible</option><option>1 - 2 months</option><option>3+ months</option><option>Flexible</option></select></label>
+          <label><span data-en="Tell me about your project" data-ar="أخبرني عن مشروعك">Tell me about your project</span><textarea name="message" required rows="4" placeholder="Project goals, timeline and budget..."></textarea></label>
+          <button type="submit" class="btn btn-primary"><span data-en="Prepare project request" data-ar="تجهيز طلب المشروع">Prepare project request</span><i class="fa-solid fa-paper-plane"></i></button><button type="button" class="copy-email" id="copy-email"><i class="fa-regular fa-copy"></i><span data-en="Copy email" data-ar="نسخ البريد">Copy email</span></button><small data-en="Your email app will open with the complete request ready to send." data-ar="سيفتح تطبيق البريد وطلب المشروع كاملاً وجاهزاً للإرسال.">Your email app will open with the complete request ready to send.</small>
+        </form>
+        <div class="socials"><a href="https://www.linkedin.com/in/abedelmabod" target="_blank" rel="noopener">LinkedIn <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="https://www.facebook.com/AbedElmabod/" target="_blank" rel="noopener">Facebook <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="https://www.instagram.com/abedelmabod/" target="_blank" rel="noopener">Instagram <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+      </div>
+    </section>
+  </main>
+  <aside class="settings-panel" id="settings-panel" aria-label="Appearance settings"><div class="settings-head"><strong data-en="Appearance" data-ar="المظهر">Appearance</strong><button id="settings-close" aria-label="Close settings">×</button></div><p data-en="Choose your accent color" data-ar="اختر اللون الرئيسي">Choose your accent color</p><div class="color-options"><button class="active" data-color="#35f2a1" style="--swatch:#35f2a1" aria-label="Green"></button><button data-color="#55c8ff" style="--swatch:#55c8ff" aria-label="Blue"></button><button data-color="#a879ff" style="--swatch:#a879ff" aria-label="Purple"></button><button data-color="#ffb84d" style="--swatch:#ffb84d" aria-label="Orange"></button></div><button class="motion-toggle" id="motion-toggle"><span data-en="Motion effects" data-ar="تأثيرات الحركة">Motion effects</span><i class="fa-solid fa-toggle-on"></i></button></aside>
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-backdrop" data-close-modal></div><div class="modal-content"><button class="modal-close" data-close-modal aria-label="Close">×</button><span class="project-index" id="modal-type"></span><h2 id="modal-title"></h2><p id="modal-description"></p><div class="modal-columns"><div><small data-en="THE CHALLENGE" data-ar="التحدي">THE CHALLENGE</small><p id="modal-challenge"></p></div><div><small data-en="THE SOLUTION" data-ar="الحل">THE SOLUTION</small><p id="modal-solution"></p></div></div><div class="tags" id="modal-tags"></div></div></div>
+  <a class="whatsapp-float" href="https://wa.me/201206785079?text=Hello%20Abedelmabod%2C%20I%20have%20a%20project%20idea." target="_blank" rel="noopener" aria-label="Contact on WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+  <button class="back-top" id="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <footer><div class="container footer-inner"><a href="#home" class="logo"><span>&lt;</span>Abedelmabod<span>/&gt;</span></a><p>© <span id="year"></span> Abedelmabod Ahmed. <span data-en="Built with intent." data-ar="صُنع بعناية.">Built with intent.</span></p><a href="#home" aria-label="Back to top"><span data-en="Back to top" data-ar="للأعلى">Back to top</span> ↑</a></div></footer>
+</body>
+</html>
